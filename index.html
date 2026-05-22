@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Math Battle ⚡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ░░ MENU ░░ -->
+  <div id="screen-menu" class="screen active">
+    <div class="menu-content">
+      <div class="logo-spark">⚡</div>
+      <h1 class="title">MATH<br>BATTLE</h1>
+      <p class="subtitle">O DUELO DAS EQUAÇÕES</p>
+      <button class="btn-primary" id="btn-start">▶ INICIAR</button>
+    </div>
+  </div>
+
+  <!-- ░░ SETUP ░░ -->
+  <div id="screen-setup" class="screen">
+    <div class="setup-wrap">
+      <h2>CONFIGURAR PARTIDA</h2>
+
+      <div class="card">
+        <p class="label">JOGADORES</p>
+        <div class="count-row">
+          <button class="count-btn active" data-count="2">2</button>
+          <button class="count-btn"        data-count="3">3</button>
+          <button class="count-btn"        data-count="4">4</button>
+        </div>
+      </div>
+
+      <div class="card" id="player-inputs"></div>
+
+      <button class="btn-primary" id="btn-play">⚡ BATALHAR!</button>
+      <button class="btn-ghost"   id="btn-back">← Voltar</button>
+    </div>
+  </div>
+
+  <!-- ░░ GAME ░░ -->
+  <div id="screen-game" class="screen">
+    <div id="question-area">
+      <div id="timer-track"><div id="timer-bar"></div></div>
+      <div id="q-meta">
+        <span id="q-num">Questão 1</span>
+        <span id="q-time">12s</span>
+      </div>
+      <div id="q-text"></div>
+    </div>
+    <div id="players-area"></div>
+  </div>
+
+  <!-- ░░ POWER-UP ░░ -->
+  <div id="screen-powerup" class="screen overlay">
+    <div class="overlay-card">
+      <div id="pu-icon" class="big-icon">⚡</div>
+      <div id="pu-player"  class="overlay-title"></div>
+      <div id="pu-reason"  class="overlay-sub"></div>
+      <div id="powerup-options" class="option-list"></div>
+    </div>
+  </div>
+
+  <!-- ░░ SABOTAGE TARGET ░░ -->
+  <div id="screen-sabotage" class="screen overlay">
+    <div class="overlay-card">
+      <div class="big-icon">🎯</div>
+      <div class="overlay-title">Escolha o Alvo!</div>
+      <div id="sab-sub" class="overlay-sub"></div>
+      <div id="sabotage-targets" class="option-list"></div>
+    </div>
+  </div>
+
+  <!-- ░░ GAME OVER ░░ -->
+  <div id="screen-gameover" class="screen">
+    <div class="gameover-wrap">
+      <div class="trophy">🏆</div>
+      <div id="go-winner" class="go-winner"></div>
+      <div class="go-label">VENCEDOR!</div>
+      <div id="go-scores" class="scores-list"></div>
+      <button class="btn-primary" id="btn-restart">↺ JOGAR NOVAMENTE</button>
+      <button class="btn-ghost"   id="btn-menu">⌂ MENU</button>
+    </div>
+  </div>
+
+  <!-- ░░ TOAST ░░ -->
+  <div id="toast"></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
